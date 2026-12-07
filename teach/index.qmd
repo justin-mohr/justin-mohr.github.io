@@ -43,5 +43,6 @@ format:
 <tr><td>26</td><td>Thu Nov 19</td><td>Review for Final</td><td>class-26</td><td><a href="https://jmohr.me/fina3000/class-26-preclass.html">pre</a> &middot; <a href="https://jmohr.me/fina3000/class-26-postclass.html">post</a></td></tr>
 <tr><td>27</td><td>Tue Dec 1</td><td>Review for Final</td><td>class-26</td><td><a href="https://jmohr.me/fina3000/class-26-preclass.html">pre</a> &middot; <a href="https://jmohr.me/fina3000/class-26-postclass.html">post</a></td></tr>
 <tr><td>28</td><td>Thu Dec 3</td><td>Review for Final</td><td>class-26</td><td><a href="https://jmohr.me/fina3000/class-26-preclass.html">pre</a> &middot; <a href="https://jmohr.me/fina3000/class-26-postclass.html">post</a></td></tr>
+<tr><td>Final</td><td>Dec 7-11</td><td>Cumulative Final Exam</td><td>final-exam</td><td><a href="https://jmohr.me/fina3000/final-exam-postclass.html">post</a></td></tr>
 </tbody></table>
 ```
